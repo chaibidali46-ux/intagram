@@ -1,0 +1,140 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #fafafa;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.page {
+    width: 100%;
+    max-width: 350px;
+    text-align: center;
+}
+
+.login-card {
+    background: white;
+    border: 1px solid #dbdbdb;
+    padding: 40px 35px;
+}
+
+.logo {
+    font-family: cursive;
+    font-size: 42px;
+    color: #000000;
+    margin-bottom: 12px;
+}
+
+.subtitle {
+    color: hsla(317, 7%, 19%, 0.507);
+    font-size: 14px;
+    margin-bottom: 25px;
+}
+
+input {
+    width: 100%;
+    padding: 13px 10px;
+    margin-bottom: 8px;
+    background: #fafafa;
+    border: 1px solid #dbdbdb;
+    border-radius: 4px;
+    font-size: 13px;
+}
+
+button {
+    width: 100%;
+    padding: 11px;
+    margin-top: 10px;
+    border: none;
+    border-radius: 8px;
+    background: #0095f6;
+    color: white;
+    font-weight: bold;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.separator {
+    margin: 25px 0;
+    color: #737373;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.facebook, .forgot {
+    display: block;
+    text-decoration: none;
+    margin-bottom: 20px;
+    font-size: 13px;
+}
+
+.facebook {
+    color: #385185;
+    font-weight: bold;
+}
+
+.forgot {
+    color: #00376b;
+}
+
+.signup {
+    background: white;
+    border: 1px solid #dbdbdb;
+    margin-top: 10px;
+    padding: 22px 10px;
+    font-size: 13px;
+}
+
+.signup a {
+    color: #0095f6;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+footer {
+    margin-top: 25px;
+    color: #999;
+    font-size: 11px;
+}
+
+#message {
+    margin-top: 15px;
+    font-size: 12px;
+    color: #237a42;
+}
+
+@media (max-width: 480px) {
+    body {
+        padding: 0;
+        background: white;
+    }
+
+    .page {
+        max-width: 100%;
+    }
+
+    .login-card {
+        border: none;
+        padding: 35px 25px;
+    }
+
+    .signup {
+        border-left: none;
+        border-right: none;
+    }
+}
+
+@media (min-width: 768px) {
+    .page {
+        max-width: 350px;
+    }
+}
